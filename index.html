@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Daily Tasks</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and stay productive</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Add New Task</h2>
+
+            <form>
+                <label>Task Title</label>
+                <input type="text"
+                       placeholder="Enter your task">
+
+                <label>Due Date</label>
+                <input type="date">
+
+                <label>Priority</label>
+                <select>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Tasks</h2>
+
+            <div>
+                <button>All</button>
+                <button>Active</button>
+                <button>Completed</button>
+            </div>
+
+            <ul>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Complete MERN assignment</span>
+                    <span>High</span>
+                    <span>30 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Prepare class presentation</span>
+                    <span>Medium</span>
+                    <span>31 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span>Submit web programming task</span>
+                    <span>Low</span>
+                    <span>28 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Read research paper</span>
+                    <span>High</span>
+                    <span>01 Jan 2027</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span>Organize study notes</span>
+                    <span>Medium</span>
+                    <span>29 Dec 2026</span>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Daily Tasks | 2026</p>
+    </footer>
+
+</body>
+</html>
